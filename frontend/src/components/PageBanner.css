@@ -1,0 +1,46 @@
+.page-banner {
+  background: linear-gradient(125deg, var(--color-navy-dark) 0%, var(--color-navy) 65%, #163A5F 100%);
+  color: var(--color-white);
+  padding: 4.5rem 0 4rem;
+  border-bottom: 3px solid var(--color-gold);
+}
+
+.page-banner__inner {
+  max-width: 780px;
+}
+
+.breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.78rem;
+  color: rgba(255, 255, 255, 0.65);
+  margin-bottom: 1.1rem;
+}
+
+.breadcrumb a:hover {
+  color: var(--color-gold);
+}
+
+.page-banner__eyebrow {
+  display: block;
+  color: var(--color-gold);
+}
+
+.page-banner__title {
+  color: var(--color-white);
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.page-banner__subtitle {
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.04rem;
+  line-height: 1.7;
+  max-width: 640px;
+}
+
+@media (max-width: 768px) {
+  .page-banner {
+    padding: 3.25rem 0 3rem;
+  }
+}
